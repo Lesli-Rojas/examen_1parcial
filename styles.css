@@ -1,0 +1,158 @@
+:root {
+    --azul-1: #0f172a;
+    --azul-2: #1e3a8a;
+    --azul-3: #2563eb;
+    --azul-4: #60a5fa;
+    --fondo: #f1f5f9;
+}
+
+body {
+    font-family: 'Poppins', sans-serif;
+    background: var(--fondo);
+}
+
+/* HERO */
+.hero {
+    height: 100vh;
+    background: linear-gradient(
+        rgba(15,23,42,0.4),
+        rgba(15,23,42,0.4)
+    ),
+    url("https://i.pinimg.com/736x/d6/af/ec/d6afece09d29a165d0cd34cede18acef.jpg")
+    center/cover no-repeat;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+
+    animation: zoomHero 20s ease-in-out infinite alternate;
+}
+
+@keyframes zoomHero {
+    from {
+        background-size: 100%;
+    }
+    to {
+        background-size: 115%;
+    }
+}
+
+
+.hero-content {
+    color: white;
+}
+
+.title-animated {
+    font-size: 3.4rem;
+    font-weight: 700;
+    letter-spacing: 1px;
+    animation: float 4s ease-in-out infinite;
+}
+
+@keyframes float {
+    0% { transform: translateY(0); }
+    50% { transform: translateY(-14px); }
+    100% { transform: translateY(0); }
+}
+
+/* CONTENEDOR */
+.container {
+    display: flex;
+    justify-content: center;
+    gap: 35px;
+    padding: 80px;
+    flex-wrap: wrap;
+}
+
+/* TARJETAS */
+.card {
+    background: white;
+    width: 330px;
+    padding: 30px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 15px 35px rgba(37,99,235,0.15);
+    transition: all 0.35s ease;
+    border-top: 5px solid var(--azul-3);
+}
+
+.card img {
+    width: 350px;   /* antes 90px */
+    margin-bottom: 12px;
+    opacity: 0.85;
+}
+
+
+.card:hover {
+    transform: translateY(-15px) scale(1.02);
+    box-shadow: 0 25px 50px rgba(37,99,235,0.25);
+}
+
+.card h2 {
+    color: var(--azul-2);
+}
+
+/* FORM */
+input, select {
+    width: 100%;
+    padding: 11px;
+    margin: 8px 0;
+    border-radius: 10px;
+    border: 1px solid #c7d2fe;
+    font-family: 'Poppins';
+    outline: none;
+}
+
+input:focus, select:focus {
+    border-color: var(--azul-3);
+    box-shadow: 0 0 0 2px rgba(37,99,235,0.2);
+}
+
+/* MOTIVO BOX */
+.motivo-box {
+    margin-top: 10px;
+    text-align: left;
+}
+
+.motivo-title {
+    font-weight: 500;
+    color: var(--azul-2);
+    margin-bottom: 6px;
+}
+
+.motivo-option {
+    display: block;
+    padding: 10px;
+    margin: 6px 0;
+    border-radius: 10px;
+    background: #e0e7ff;
+    cursor: pointer;
+    transition: 0.3s;
+}
+
+.motivo-option:hover {
+    background: #c7d2fe;
+}
+
+.motivo-option input {
+    margin-right: 8px;
+}
+
+/* BOTÓN */
+button {
+    background: linear-gradient(135deg, var(--azul-3), var(--azul-4));
+    color: white;
+    border: none;
+    padding: 13px;
+    width: 100%;
+    border-radius: 12px;
+    cursor: pointer;
+    margin-top: 15px;
+    font-size: 1rem;
+    transition: 0.3s;
+}
+
+button:hover {
+    transform: scale(1.03);
+    box-shadow: 0 10px 25px rgba(37,99,235,0.4);
+}

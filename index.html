@@ -1,0 +1,96 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <title>Ingeniería en Sistemas</title>
+    <link rel="stylesheet" href="styles.css">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;500;700&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- HERO -->
+    <header class="hero">
+        <div class="hero-content">
+            <h1 class="title-animated">Ingeniería en Sistemas Computacionales</h1>
+            <p>Donde la tecnología se convierte en tu futuro</p>
+        </div>
+    </header>
+
+    <!-- CONTENEDOR -->
+    <main class="container">
+
+        <!-- OBJETIVOS -->
+        <section class="card">
+            <img src="assets/robot.png">
+            <h2>¿Por qué estudiar esta carrera?</h2>
+            <p>
+                Forma parte de una disciplina que transforma ideas en soluciones reales,
+                creando sistemas, aplicaciones y tecnologías que impulsan la innovación
+                en empresas, industrias y en la vida cotidiana.
+            </p>
+        </section>
+
+        <!-- CONTENIDOS -->
+        <section class="card">
+            <img src="assets/robot (1).png">
+            <h2>Lo que aprenderás</h2>
+            <ul>
+                <li>Desarrollo de software y programación</li>
+                <li>Bases de datos e información digital</li>
+                <li>Redes, seguridad y cloud</li>
+                <li>Inteligencia Artificial</li>
+                <li>Aplicaciones web y móviles</li>
+            </ul>
+        </section>
+
+        <!-- FORMULARIO -->
+        <section class="card">
+            <h2>Solicita información</h2>
+            <p>Completa el formulario y da el primer paso hacia tu futuro profesional.</p>
+
+            <form id="contactForm">
+                <input type="text" id="nombre" placeholder="Nombre completo" required>
+                <input type="email" id="correo" placeholder="Correo electrónico" required>
+
+                <select id="nivel">
+                    <option value="">Nivel de estudios</option>
+                    <option>Secundaria</option>
+                    <option>Bachillerato / Preparatoria</option>
+                    <option>Universidad</option>
+                    <option>Otro</option>
+                </select>
+
+                <input type="text" id="carrera" placeholder="Carrera de interés">
+
+                <!-- MOTIVO DE ELECCIÓN -->
+            <div class="motivo-box">
+                <p class="motivo-title">Motivo de elección</p>
+                <label class="motivo-option">
+                    <input type="radio" name="motivo" value="Tecnología">
+                    Me gusta la tecnología
+                </label>
+                <label class="motivo-option">
+                    <input type="radio" name="motivo" value="Trabajo">
+                    Buenas oportunidades laborales
+                </label>
+                <label class="motivo-option">
+                    <input type="radio" name="motivo" value="Programación">
+                    Me interesa programar
+                </label>
+                <label class="motivo-option">
+                    <input type="radio" name="motivo" value="Innovación">
+                    Quiero innovar y crear soluciones
+                </label>
+            </div>
+
+
+                <button type="submit">Enviar información</button>
+            </form>
+            <p id="respuesta"></p>
+        </section>
+
+    </main>
+
+    <script src="script.js"></script>
+</body>
+</html>
